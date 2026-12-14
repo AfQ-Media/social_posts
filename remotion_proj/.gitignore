@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Kokoro model files (downloaded via scripts/fetch-models.sh, 150-330 MB)
+models/
+
+# Rendered outputs
+out/
+
+# Generated narration (created by scripts/narrate.py)
+public/voice/
+
+# Logs / temp
+*.log
+*.tmp
